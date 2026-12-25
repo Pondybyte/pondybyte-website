@@ -12,6 +12,7 @@ PondyByte helps small businesses build a clearer online presence and adopt pract
 
 - **Hero:** Brand positioning and primary project enquiry call to action.
 - **Services:** Web experiences, business systems and digital care.
+- **Our Work:** A featured Coastal Haven Guesthouse concept with a link to its live demo.
 - **Method:** A four-step, transparent delivery approach.
 - **Pricing:** Indicative Starter, Business and Growth packages.
 - **Studio:** Background, approach and location.
@@ -39,7 +40,7 @@ pondybyte-website/
 ├── script.js
 ├── README.md
 └── assets/
-    └── pondybyte-mark.svg
+    └── plogo.png
 ```
 
 ## Run locally
@@ -57,27 +58,21 @@ pondybyte-website/
 
 ## Brand assets and logo placement
 
-The primary logo symbol is stored at:
+The PondyByte logo mark is stored at:
 
 ```text
-assets/pondybyte-mark.svg
+assets/plogo.png
 ```
 
-It is already used in three places:
+It is used in the browser tab, header, footer and studio graphic.
 
-1. **Browser tab:** `index.html` references it as the SVG favicon.
-2. **Header:** the logo symbol appears beside the PondyByte wordmark in the navigation.
-3. **Footer:** the same lockup appears in the footer.
-
-The studio section also uses the SVG symbol as a larger brand graphic. To replace the symbol with an updated logo, keep the filename `pondybyte-mark.svg` and overwrite the file in `assets/`. The header, favicon, footer and studio graphic will then use the replacement automatically.
-
-If you have a horizontal logo with both symbol and wordmark, save it as `assets/pondybyte-logo.svg` and update the image source in the header and footer only. Keep the compact symbol as the favicon.
+To replace the mark, update `assets/plogo.png` or change its references in `index.html`.
 
 ## Contact configuration
 
 The current public contact links are configured in `index.html`:
 
-- Email: `podybyte@gmail.com`
+- Email: `pondybyte@gmail.com`
 - Phone: `+91 82704 05433`
 - WhatsApp: `+91 82704 05433`
 
