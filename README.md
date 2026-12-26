@@ -1,7 +1,7 @@
 # PondyByte | Digital Solutions & Creative Development
 
 <p align="center">
-  <img src="public/plogo.png" alt="PondyByte Logo" width="130" />
+  <img src="public/assets/plogo.png" alt="PondyByte Logo" width="130" />
 </p>
 
 <h3 align="center">Build Smarter. Grow Faster.</h3>
